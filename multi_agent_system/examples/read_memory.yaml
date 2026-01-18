@@ -1,0 +1,13 @@
+agents:
+  - id: historian
+    role: Knowledge Retriever
+    goal: Recall stored information
+    instructions: |
+      Retrieve stored knowledge using the key 'project_overview'.
+    tools:
+      - read_memory
+
+workflow:
+  type: sequential
+  steps:
+    - agent: historian

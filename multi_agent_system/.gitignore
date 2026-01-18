@@ -1,0 +1,84 @@
+# ============================
+# Python
+# ============================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+*.egg
+.pytest_cache/
+.mypy_cache/
+.pyre/
+.ruff_cache/
+
+# ============================
+# Virtual Environments
+# ============================
+venv/
+.venv/
+env/
+ENV/
+virtualenv/
+
+# ============================
+# Environment Variables
+# ============================
+.env
+.env.*
+*.env
+
+# ============================
+# Databases (Memory / Logs)
+# ============================
+orchestrator.db
+*.sqlite
+*.sqlite3
+*.db
+
+# ============================
+# Logs
+# ============================
+logs/
+*.log
+
+# ============================
+# Build / Distribution
+# ============================
+build/
+dist/
+wheelhouse/
+pip-wheel-metadata/
+
+# ============================
+# IDEs / Editors
+# ============================
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-project
+*.sublime-workspace
+
+# ============================
+# OS Files
+# ============================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ============================
+# Jupyter / Temp Files
+# ============================
+.ipynb_checkpoints/
+*.tmp
+*.temp
+*.bak
+
+# ============================
+# Tool / Agent Artifacts
+# ============================
+tool_outputs/
+agent_outputs/
+memory_dumps/

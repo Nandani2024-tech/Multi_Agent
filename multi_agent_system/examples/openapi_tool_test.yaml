@@ -1,0 +1,15 @@
+agents:
+  - id: calculator
+    role: Math Assistant
+    goal: Perform numerical calculations accurately
+    model: gpt-4o-mini
+    tools:
+      - python
+    instructions: |
+      Use the python tool for all calculations.
+      Do not guess math results.
+
+workflow:
+  type: sequential
+  steps:
+    - agent: calculator

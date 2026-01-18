@@ -1,0 +1,4 @@
+Python is a high-level, interpreted programming language.
+It supports multiple programming paradigms, including procedural, object-oriented, and functional programming.
+Python has a large standard library and an active ecosystem of third-party packages.
+Its simplicity and readability make it ideal for beginners and experienced developers alike.

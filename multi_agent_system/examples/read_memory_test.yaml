@@ -1,0 +1,14 @@
+agents:
+  - id: memory_agent
+    role: Memory Analyst
+    goal: Retrieve previous tool outputs
+    instructions: |
+      Use the read_memory tool to fetch the output of the last file read tool for 'python_info.txt'
+      and summarize what was in that file. Return the exact content if possible.
+    tools:
+      - read_memory
+
+workflow:
+  type: sequential
+  steps:
+    - agent: memory_agent

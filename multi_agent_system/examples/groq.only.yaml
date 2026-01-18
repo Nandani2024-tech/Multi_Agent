@@ -1,0 +1,11 @@
+agents:
+  - id: groq_agent
+    role: AI Assistant
+    goal: Test Groq model output
+    model: llama-3.3-70b-versatile
+    instructions: |
+      You are testing the Groq LLM. Respond concisely.
+workflow:
+  type: sequential
+  steps:
+    - agent: groq_agent

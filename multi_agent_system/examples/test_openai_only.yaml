@@ -1,0 +1,14 @@
+agents:
+  - id: root
+    role: Team Manager
+    goal: Produce a short project plan.
+    model: openai/gpt-4o-mini
+    instructions: |
+      You are the Team Manager.
+      Create a concise 5-step project workflow plan.
+      Do NOT delegate. Just answer directly.
+
+workflow:
+  type: sequential
+  steps:
+    - agent: root

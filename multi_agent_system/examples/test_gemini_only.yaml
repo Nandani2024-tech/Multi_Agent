@@ -1,0 +1,26 @@
+agents:
+  - id: root
+    role: Team Manager
+    goal: Coordinate the team and produce the final itinerary.
+    model: google/gemini-flash-latest
+    sub_agents: ["helper"]
+    instructions: |
+      You are the Team Manager.
+      1. Analyze the user's request.
+      2. If it requires research or creativity, DELEGATE it to the 'helper'.
+      3. CRITICAL: To delegate, return JSON: {"tool": "delegate", "args": {"agent_id": "helper", "task": "..."}}
+      4. Once the helper replies, synthesize their answer into a final formatted response.
+
+  - id: helper
+    role: Travel Specialist
+    goal: Find the best attractions and details.
+    model: google/gemini-flash-latest
+    instructions: |
+      You are a travel expert using Gemini.
+      1. Provide specific, high-quality recommendations.
+      2. Be concise but detailed.
+
+workflow:
+  type: sequential
+  steps:
+    - agent: root

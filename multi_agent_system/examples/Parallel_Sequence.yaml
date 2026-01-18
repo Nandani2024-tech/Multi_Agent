@@ -1,0 +1,35 @@
+agents:
+  - id: market_researcher
+    role: Market Researcher
+    goal: Research AI adoption in enterprises
+    instructions: "Provide 3 key trends in enterprise AI adoption."
+    tools: []
+
+  - id: tech_researcher
+    role: Technology Analyst
+    goal: Research recent AI technical breakthroughs
+    instructions: "List 3 recent technical breakthroughs in AI."
+    tools: []
+
+  - id: writer
+    role: Technical Writer
+    goal: Write a combined summary
+    instructions: "Combine the research into a short executive summary."
+    tools: []
+
+  - id: reviewer
+    role: Editor
+    goal: Review and refine the summary
+    instructions: "Polish the summary for clarity and conciseness."
+    tools: []
+
+workflow:
+  type: sequential
+  steps:
+    - type: parallel
+      branches:
+        - market_researcher
+        - tech_researcher
+      then:
+        agent: writer
+    - agent: reviewer

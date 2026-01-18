@@ -1,0 +1,13 @@
+agents:
+  - id: file_reader
+    role: File Inspector
+    goal: Read configuration files
+    instructions: |
+      Read the contents of the file 'python_info.txt' and summarize it.
+    tools:
+      - file_read
+
+workflow:
+  type: sequential
+  steps:
+    - agent: file_reader

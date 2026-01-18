@@ -1,0 +1,21 @@
+agents:
+  - id: analyst
+    role: Data Analyst
+    goal: Analyze numerical data
+    instructions: |
+      Use Python to compute the sum and average of a list of numbers.
+    tools:
+      - python
+
+  - id: writer
+    role: Report Writer
+    goal: Summarize the analysis
+    instructions: |
+      Write a short explanation of the computed results.
+    tools: []  # Explicitly no tools allowed
+
+workflow:
+  type: sequential
+  steps:
+    - agent: analyst
+    - agent: writer
